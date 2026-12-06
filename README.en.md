@@ -1,0 +1,64 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-white.png">
+  <img src="docs/logo-dark.png" alt="SouliTEK" width="380">
+</picture>
+
+<h1>SouliTEK Skills</h1>
+
+<h3>Skills that check computers, for Claude Code and Codex</h3>
+
+<p><a href="README.md">עברית</a> · <b>English</b></p>
+
+<p>
+<a href="https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip"><img src="https://img.shields.io/badge/Download-SouliTEK--Skills.zip-05E5BA?style=flat-square&logo=github&logoColor=white" alt="Download"></a>
+<a href="https://soulitek.co.il"><img src="https://img.shields.io/badge/soulitek.co.il-website-1A5FC9?style=flat-square" alt="soulitek.co.il"></a>
+<a href="https://github.com/Soulitek/Soulitek-Skills/releases"><img src="https://img.shields.io/badge/Releases-all%20versions-1A5FC9?style=flat-square" alt="Releases"></a>
+</p>
+
+<p>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/Soulitek/Soulitek-Skills?label=License" alt="License"></a>
+<a href="https://soulitek.co.il"><img src="https://img.shields.io/badge/made%20by-SouliTEK-05E5BA" alt="Made by SouliTEK"></a>
+<img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Windows">
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Claude%20Code-supported-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+<img src="https://img.shields.io/badge/Codex-supported-111111?style=for-the-badge" alt="Codex">
+</p>
+
+</div>
+<br>
+
+🔒 The skills only read data and change nothing. We at SouliTEK collect no data, and the report is saved only on your computer. The check results go only to the AI agent you work with, like anything else in your chat with it.
+
+## 📋 Skills
+
+| Skill | What it does | What to tell the agent |
+|---|---|---|
+| 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Checks the battery, disks, Windows license and warranty, explains each finding and opens a PDF report with AI recommendations. The report is in Hebrew. | Check this laptop |
+
+## 🚀 Install
+
+Works in the Claude app on the Code tab, or in Codex. Not in the regular chat.
+
+1️⃣ Open any folder on the Code tab.
+
+2️⃣ Send this in the chat:
+
+```
+Install the SouliTEK skills from https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip into this folder
+```
+
+3️⃣ Type the request from the table and approve the check.
+
+## 📦 Manual install
+
+Download [SouliTEK-Skills.zip](https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip), choose "Extract All", and open the SouliTEK-Skills folder on the Code tab or in Codex.
+
+For an existing project, copy the skill folder to the same place in the project: for Claude Code from `.claude\skills`, for Codex from `.agents\skills`.
+
+---
+
+<p align="center">Made by SouliTEK · <a href="https://soulitek.co.il">soulitek.co.il</a> · MIT License</p>

@@ -1,0 +1,18 @@
+{
+  "author": "Soulitek",
+  "version": "1.0.0",
+  "category": "developer-tools",
+  "tags": {
+    "he": ["בדיקת מחשב", "בדיקת לפטופ", "סוללה", "דיסק", "אחריות"],
+    "en": ["computer check", "laptop check", "battery", "disk", "warranty"]
+  },
+  "display_name": {
+    "he": "בדיקת לפטופ",
+    "en": "Laptop Check"
+  },
+  "display_description": {
+    "he": "בודק לפטופ Windows: סוללה, דיסק, רישיון, התקנה אחרונה ואחריות, עם הסבר לכל ממצא, המלצות AI ודוח PDF בעברית.",
+    "en": "Checks a Windows laptop: battery, disk, license, last install and warranty, with a plain explanation of each finding, AI recommendations and a Hebrew PDF report."
+  },
+  "supported_agents": ["claude-code", "codex"]
+}

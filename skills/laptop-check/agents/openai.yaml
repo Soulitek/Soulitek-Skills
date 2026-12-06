@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laptop Check by SouliTEK"
+  short_description: "Check a Windows laptop, with a Hebrew PDF report and AI recommendations"
+  default_prompt: "תבדוק את הלפטופ הזה"
