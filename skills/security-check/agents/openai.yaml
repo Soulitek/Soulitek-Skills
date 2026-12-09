@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Check by SouliTEK"
+  short_description: "Check the security of a Windows computer, with a Hebrew PDF report and AI recommendations"
+  default_prompt: "תבדוק את האבטחה של המחשב"
