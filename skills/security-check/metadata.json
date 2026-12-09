@@ -1,0 +1,18 @@
+{
+  "author": "Soulitek",
+  "version": "1.0.0",
+  "category": "developer-tools",
+  "tags": {
+    "he": ["בדיקת אבטחה", "אבטחת מידע", "עדכוני Windows", "CVE", "BitLocker", "אנטי וירוס"],
+    "en": ["security check", "information security", "Windows updates", "CVE", "BitLocker", "antivirus"]
+  },
+  "display_name": {
+    "he": "בדיקת אבטחה",
+    "en": "Security Check"
+  },
+  "display_description": {
+    "he": "בודק את האבטחה של מחשב Windows: הצפנה, אנטי וירוס, חומת אש, עדכונים ופרצות CVE שלא תוקנו, Secure Boot ו TPM, מנהלים וגיבוי, עם ציון אבטחה, המלצות AI ודוח PDF בעברית.",
+    "en": "Checks the security of a Windows computer: encryption, antivirus, firewall, updates and unfixed CVEs, Secure Boot and TPM, administrators and backup, with a security score, AI recommendations and a Hebrew PDF report."
+  },
+  "supported_agents": ["claude-code", "codex"]
+}
