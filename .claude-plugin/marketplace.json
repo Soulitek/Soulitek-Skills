@@ -1,0 +1,11 @@
+{
+  "name": "soulitek-skills",
+  "owner": { "name": "SouliTEK" },
+  "plugins": [
+    {
+      "name": "usage-bar",
+      "source": "./mods/usage-bar",
+      "description": "Context, rate-limit and cost bars above the prompt, with quick buttons"
+    }
+  ]
+}
