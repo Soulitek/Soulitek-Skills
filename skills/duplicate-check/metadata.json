@@ -1,0 +1,18 @@
+{
+  "author": "Soulitek",
+  "version": "1.0.0",
+  "category": "developer-tools",
+  "tags": {
+    "he": ["קבצים כפולים", "כפילויות", "פינוי מקום", "דיסק מלא", "OneDrive"],
+    "en": ["duplicate files", "duplicates", "free disk space", "disk full", "OneDrive"]
+  },
+  "display_name": {
+    "he": "בדיקת כפילויות",
+    "en": "Duplicate Check"
+  },
+  "display_description": {
+    "he": "מוצא קבצים כפולים בתיקיות המשתמש לפי התוכן, גם עם שמות שונים, מראה כמה מקום הם מבזבזים, ופותח דוח PDF בעברית עם המלצות AI. לא מוחק כלום.",
+    "en": "Finds duplicate files in the user folders by content, even with different names, shows how much space they waste, and opens a Hebrew PDF report with AI recommendations. Deletes nothing."
+  },
+  "supported_agents": ["claude-code", "codex"]
+}

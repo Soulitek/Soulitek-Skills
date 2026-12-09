@@ -39,6 +39,7 @@
 |---|---|---|
 | 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Checks the battery, disks, Windows license and warranty, explains each finding and opens a PDF report with AI recommendations. The report is in Hebrew. | Check this laptop |
 | 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Checks encryption, antivirus, firewall, Windows updates and unfixed CVEs, Secure Boot and TPM, administrators and backup. Gives a security score and opens a PDF report with AI recommendations. The report is in Hebrew. | Check the security of this computer |
+| 🗂️&nbsp;[Duplicate&nbsp;Check](skills/duplicate-check) | Finds duplicate files in the user folders by content, even with different names, shows how much space they waste and opens a PDF report with AI recommendations on which copy to keep. Deletes nothing. The report is in Hebrew. | Find duplicate files on this computer |
 | ✍️&nbsp;[Humanizer](skills/humanizer) | Rewrites Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing. Keeps your voice, adds no facts, and marks what is missing. For posts, emails and web text. | תעשה את הטקסט הזה אנושי |
 
 ## ✍️ Humanizer examples
@@ -204,6 +205,34 @@ Install in a terminal session:
 In the Claude app: click + next to the prompt box, then Plugins, Add marketplace with `Soulitek/Soulitek-Skills`, then Add plugin.
 
 🔒 The mod keeps one setting (HE/EN) on your computer and sends no data anywhere.
+
+## 🗑️ Uninstall
+
+The skills are only files in a folder. They install no program in Windows and change no settings, so deleting the files removes them.
+
+**One skill:** delete the skill's folder, for example `duplicate-check`, from `.claude\skills` and from `.agents\skills` in the folder where you installed them.
+
+**All skills:** if you installed them into a SouliTEK-Skills folder, delete the whole folder. If you installed them into an existing project, delete only the `laptop-check`, `security-check`, `duplicate-check` and `humanizer` folders from `.claude\skills` and from `.agents\skills`.
+
+You can also ask the agent in the chat:
+
+```
+Delete the SouliTEK skills from this folder
+```
+
+**What the checks leave behind:** each check keeps work files in the folder where it ran (`.laptop-check`, `.security-check`, `.duplicate-check`), and a PDF report on the Desktop. They are not deleted with the skills, and you can delete them by hand.
+
+**The mod:** in a terminal session:
+
+```
+/plugin uninstall usage-bar@soulitek-skills
+```
+
+In the Claude app: click + next to the prompt box, then Plugins, and remove Usage Bar. To also remove the marketplace:
+
+```
+/plugin marketplace remove soulitek-skills
+```
 
 ---
 
