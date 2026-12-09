@@ -39,6 +39,7 @@
 |---|---|---|
 | 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Checks the battery, disks, Windows license and warranty, explains each finding and opens a PDF report with AI recommendations. The report is in Hebrew. | Check this laptop |
 | 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Checks encryption, antivirus, firewall, Windows updates and unfixed CVEs, Secure Boot and TPM, administrators and backup. Gives a security score and opens a PDF report with AI recommendations. The report is in Hebrew. | Check the security of this computer |
+| ✍️&nbsp;[Humanizer](skills/humanizer) | Rewrites Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing. Keeps your voice, adds no facts, and marks what is missing. For posts, emails and web text. | תעשה את הטקסט הזה אנושי |
 
 ## 🚀 Install
 

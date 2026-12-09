@@ -1,0 +1,18 @@
+{
+  "author": "Soulitek",
+  "version": "1.0.0",
+  "category": "writing",
+  "tags": {
+    "he": ["כתיבה אנושית", "סימני AI", "עריכת טקסט", "עברית", "פוסטים", "מיילים"],
+    "en": ["humanizer", "AI writing signs", "text editing", "Hebrew", "social posts", "emails"]
+  },
+  "display_name": {
+    "he": "הומניזר",
+    "en": "Humanizer"
+  },
+  "display_description": {
+    "he": "משכתב טקסט בעברית שנשמע כמו AI, לפי סימני כתיבת AI מוויקיפדיה: שומר על הקול שלכם, לא מוסיף עובדות, ומסמן טענות ריקות להשלמה. לפוסטים, מיילים וטקסטים לאתר.",
+    "en": "Rewrites Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing: keeps your voice, adds no facts, and marks empty claims for you to fill in. For posts, emails and web text."
+  },
+  "supported_agents": ["claude-code", "codex"]
+}

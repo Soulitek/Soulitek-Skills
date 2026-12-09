@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer by SouliTEK"
+  short_description: "Rewrite Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing"
+  default_prompt: "תעשה את הטקסט הזה אנושי"
