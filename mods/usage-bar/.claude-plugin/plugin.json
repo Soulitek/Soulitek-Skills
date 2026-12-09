@@ -1,0 +1,1 @@
+{ "name": "usage-bar", "version": "0.1.0", "description": "Shows context, rate-limit and cost usage bars above the prompt", "types": "./types/index.d.ts" }

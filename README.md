@@ -189,6 +189,24 @@
 
 לפרויקט קיים מעתיקים את תיקיית הסקיל לאותו מקום בפרויקט: ל Claude Code מתוך `.claude\skills`, ל Codex מתוך `.agents\skills`.
 
+## 🧩 מודים
+
+מוד משנה את הממשק של Claude Code עצמו. מודים עובדים ב Claude Code בטרמינל ובאפליקציה של Claude בלשונית Code. הם לא עובדים ב Codex.
+
+| מוד | מה הוא עושה |
+|---|---|
+| 📊&nbsp;[Usage&nbsp;Bar](mods/usage-bar) | פס מעל תיבת הכתיבה: כמה מהקונטקסט נוצל, המגבלות של 5 שעות ו 7 ימים, ועלות משוערת. כפתורים: Go (ממשיך עם ההמלצות), Summary (סיכום קצר), HE/EN (תשובות בעברית בכל הסשנים) ו Doctor. |
+
+התקנה בסשן בטרמינל:
+
+```
+/plugin install usage-bar --marketplace Soulitek/Soulitek-Skills
+```
+
+באפליקציה של Claude: לוחצים + ליד תיבת הכתיבה, Plugins, Add marketplace עם `Soulitek/Soulitek-Skills`, ואז Add plugin.
+
+🔒 המוד שומר הגדרה אחת בלבד (HE/EN) אצלכם במחשב ולא שולח שום נתון.
+
 ---
 
 <p align="center">נוצר על ידי SouliTEK · <a href="https://soulitek.co.il">soulitek.co.il</a> · רישיון MIT</p>

@@ -187,6 +187,24 @@ Download [SouliTEK-Skills.zip](https://github.com/Soulitek/Soulitek-Skills/relea
 
 For an existing project, copy the skill folder to the same place in the project: for Claude Code from `.claude\skills`, for Codex from `.agents\skills`.
 
+## 🧩 Mods
+
+A mod changes the Claude Code interface itself. Mods work in Claude Code in a terminal and in the Claude app on the Code tab. They do not work in Codex.
+
+| Mod | What it does |
+|---|---|
+| 📊&nbsp;[Usage&nbsp;Bar](mods/usage-bar) | A bar above the prompt box: context used, 5-hour and 7-day limits, and estimated cost. Buttons: Go (continue with the recommendations), Summary, HE/EN (Hebrew answers in all sessions) and Doctor. |
+
+Install in a terminal session:
+
+```
+/plugin install usage-bar --marketplace Soulitek/Soulitek-Skills
+```
+
+In the Claude app: click + next to the prompt box, then Plugins, Add marketplace with `Soulitek/Soulitek-Skills`, then Add plugin.
+
+🔒 The mod keeps one setting (HE/EN) on your computer and sends no data anywhere.
+
 ---
 
 <p align="center">Made by SouliTEK · <a href="https://soulitek.co.il">soulitek.co.il</a> · MIT License</p>
