@@ -1,0 +1,4 @@
+interface:
+  display_name: "Duplicate Check by SouliTEK"
+  short_description: "Find duplicate files in the user folders, with a Hebrew PDF report and AI recommendations"
+  default_prompt: "תמצא קבצים כפולים במחשב"
