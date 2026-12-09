@@ -39,6 +39,7 @@
 |---|---|---|
 | 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Checks the battery, disks, Windows license and warranty, explains each finding and opens a PDF report with AI recommendations. The report is in Hebrew. | Check this laptop |
 | 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Checks encryption, antivirus, firewall, Windows updates and unfixed CVEs, Secure Boot and TPM, administrators and backup. Gives a security score and opens a PDF report with AI recommendations. The report is in Hebrew. | Check the security of this computer |
+| 🗂️&nbsp;[Duplicate&nbsp;Check](skills/duplicate-check) | Finds duplicate files in the user folders by content, even with different names, shows how much space they waste and opens a PDF report with AI recommendations on which copy to keep. Deletes nothing. The report is in Hebrew. | Find duplicate files on this computer |
 
 ## 🚀 Install
 
