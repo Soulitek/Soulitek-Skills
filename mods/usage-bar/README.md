@@ -8,6 +8,8 @@ A mod for Claude Code. It shows a bar above the prompt box:
 
 Each bar is green, then yellow at 60%, then red at 85%.
 
+<img src="../../docs/usage-bar.png" alt="Usage Bar" width="600">
+
 ## Buttons
 
 | Button | What it does |

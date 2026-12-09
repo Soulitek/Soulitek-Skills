@@ -7,7 +7,7 @@
 
 <h1>SouliTEK Skills</h1>
 
-<h3>Skills that check computers, for Claude Code and Codex</h3>
+<h3>Skills and mods for Claude Code and Codex</h3>
 
 <p><a href="README.md">עברית</a> · <b>English</b></p>
 
@@ -31,17 +31,61 @@
 </div>
 <br>
 
-🔒 The skills only read data and change nothing. We at SouliTEK collect no data, and the report is saved only on your computer. The check results go only to the AI agent you work with, like anything else in your chat with it.
+A **skill** teaches the AI agent one task. You start it with a normal sentence in the chat. Works in Claude Code and Codex.<br>
+A **mod** changes the Claude Code interface. Works in Claude Code only.
 
-## 📋 Skills
+## 💻 Computer checks
+
+Each check runs a script that reads data from Windows, and the agent writes recommendations. At the end, a Hebrew PDF report opens and is saved to the Desktop.
+
+| Skill | What it checks | What to tell the agent |
+|---|---|---|
+| 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Battery, disks, Windows license and warranty. Good before you buy a laptop. | Check this laptop |
+| 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Encryption, antivirus, firewall, updates, CVEs and backup. Gives a security score. | Check the security of this computer |
+| 🗂️&nbsp;[Duplicate&nbsp;Check](skills/duplicate-check) | Duplicate files by content, and how much space they take. Deletes nothing. | Find duplicate files on this computer |
+
+Needs: Windows 10 or 11 and Microsoft Edge.
+
+<details>
+<summary><b>💻 Laptop Check: details</b></summary>
+
+- Checks: battery health, disk health and wear, the Windows license and its type, when Windows was installed, and the serial number with a link to the warranty check.
+- The report has no user name, computer name or list of programs, because it is meant to be shown to others.
+- Changes nothing, because a laptop on sale still belongs to the seller.
+
+</details>
+
+<details>
+<summary><b>🛡️ Security Check: details</b></summary>
+
+- Checks: BitLocker encryption, antivirus, firewall, Windows updates, unfixed CVEs (and which of them attackers exploit now), Secure Boot and TPM, how many accounts are administrators, and backup in OneDrive or File History.
+- Gives a security score from 0 to 100.
+- Needs internet for the CVE check. It sends only the Windows version name.
+- Changes no setting. You decide what to fix.
+
+</details>
+
+<details>
+<summary><b>🗂️ Duplicate Check: details</b></summary>
+
+- Scans Desktop, Documents, Downloads, Pictures, Videos and Music.
+- Finds duplicates by content, even when the names differ. Checks only files of 1MB and up.
+- Skips program folders (such as `node_modules`) and OneDrive files that are only in the cloud.
+- Stops after 100 seconds. If it did not finish, the report says the check is partial.
+- The report shows the 20 biggest groups and which copy to keep. A full list is saved in a CSV file.
+- Never deletes or moves a file. You decide what to delete.
+
+</details>
+
+## ✍️ Writing
 
 | Skill | What it does | What to tell the agent |
 |---|---|---|
-| 💻&nbsp;[Laptop&nbsp;Check](skills/laptop-check) | Checks the battery, disks, Windows license and warranty, explains each finding and opens a PDF report with AI recommendations. The report is in Hebrew. | Check this laptop |
-| 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Checks encryption, antivirus, firewall, Windows updates and unfixed CVEs, Secure Boot and TPM, administrators and backup. Gives a security score and opens a PDF report with AI recommendations. The report is in Hebrew. | Check the security of this computer |
-| ✍️&nbsp;[Humanizer](skills/humanizer) | Rewrites Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing. Keeps your voice, adds no facts, and marks what is missing. For posts, emails and web text. | תעשה את הטקסט הזה אנושי |
+| ✍️&nbsp;[Humanizer](skills/humanizer) | Rewrites Hebrew text that sounds like AI. Keeps your voice, adds no facts, and marks what is missing with [פרט: ...]. | תעשה את הטקסט הזה אנושי |
 
-## ✍️ Humanizer examples
+Needs no script, terminal or internet.
+
+**Before and after examples:**
 
 Three examples from the skill's tests. Each one shows the original, a text written by AI, and the result with the skill. The post also shows an AI rewrite without the skill. Without the skill, the AI makes up facts so the text sounds good. The skill keeps only what you wrote, and marks what you need to fill in with [פרט: ...].
 
@@ -167,35 +211,36 @@ Three examples from the skill's tests. Each one shows the original, a text writt
 
 </details>
 
+
+## 🧩 Mods for Claude Code
+
+| Mod | What it does |
+|---|---|
+| 📊&nbsp;[Usage&nbsp;Bar](mods/usage-bar) | A bar above the prompt box: context used, the 5-hour and 7-day limits, and estimated cost. |
+
+<img src="docs/usage-bar.png" alt="Usage Bar" width="600">
+
+<details>
+<summary><b>📊 Usage Bar: details</b></summary>
+
+- Each bar is green, yellow from 60% and red from 85%.
+- Buttons: **Go** continues with the recommendations, **Summary** asks for a short summary, **HE/EN** turns on Hebrew answers in all sessions, **Doctor** runs `/doctor`.
+- If the session folder is inside a folder named `Clients`, the bar shows the client name.
+- Keeps one setting (HE/EN) on your computer, and sends no data anywhere.
+
+</details>
+
 ## 🚀 Install
 
-Works in the Claude app on the Code tab, or in Codex. Not in the regular chat.
-
-1️⃣ Open any folder on the Code tab.
-
-2️⃣ Send this in the chat:
+**Skills:** Open any folder in the Claude app on the Code tab, or in Codex, and send:
 
 ```
 Install the SouliTEK skills from https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip into this folder
 ```
 
-3️⃣ Type the request from the table and approve the check.
+Then tell the agent the request from the table.
 
-## 📦 Manual install
-
-Download [SouliTEK-Skills.zip](https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip), choose "Extract All", and open the SouliTEK-Skills folder on the Code tab or in Codex.
-
-For an existing project, copy the skill folder to the same place in the project: for Claude Code from `.claude\skills`, for Codex from `.agents\skills`.
-
-## 🧩 Mods
-
-A mod changes the Claude Code interface itself. Mods work in Claude Code in a terminal and in the Claude app on the Code tab. They do not work in Codex.
-
-| Mod | What it does |
-|---|---|
-| 📊&nbsp;[Usage&nbsp;Bar](mods/usage-bar) | A bar above the prompt box: context used, 5-hour and 7-day limits, and estimated cost. Buttons: Go (continue with the recommendations), Summary, HE/EN (Hebrew answers in all sessions) and Doctor. |
-
-Install in a terminal session:
+**Mods:** At the prompt of a Claude Code session in a terminal:
 
 ```
 /plugin install usage-bar --marketplace Soulitek/Soulitek-Skills
@@ -203,7 +248,21 @@ Install in a terminal session:
 
 In the Claude app: click + next to the prompt box, then Plugins, Add marketplace with `Soulitek/Soulitek-Skills`, then Add plugin.
 
-🔒 The mod keeps one setting (HE/EN) on your computer and sends no data anywhere.
+<details>
+<summary><b>Manual install of skills</b></summary>
+
+Download [SouliTEK-Skills.zip](https://github.com/Soulitek/Soulitek-Skills/releases/latest/download/SouliTEK-Skills.zip), choose "Extract All", and open the SouliTEK-Skills folder on the Code tab or in Codex.
+
+For an existing project, copy the skill folder to the same place in the project: for Claude Code from `.claude\skills`, for Codex from `.agents\skills`.
+
+</details>
+
+## 🔒 Privacy
+
+- We at SouliTEK collect no data.
+- The skills change no settings and delete no files. They write only their own work files and the report.
+- The report is saved only on your computer.
+- The results go only to the AI agent you work with, like anything else in your chat.
 
 ---
 
