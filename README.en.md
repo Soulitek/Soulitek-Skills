@@ -41,6 +41,132 @@
 | 🛡️&nbsp;[Security&nbsp;Check](skills/security-check) | Checks encryption, antivirus, firewall, Windows updates and unfixed CVEs, Secure Boot and TPM, administrators and backup. Gives a security score and opens a PDF report with AI recommendations. The report is in Hebrew. | Check the security of this computer |
 | ✍️&nbsp;[Humanizer](skills/humanizer) | Rewrites Hebrew text that sounds like AI, based on Wikipedia's signs of AI writing. Keeps your voice, adds no facts, and marks what is missing. For posts, emails and web text. | תעשה את הטקסט הזה אנושי |
 
+## ✍️ Humanizer examples
+
+Three examples from the skill's tests. Each one shows the original, a text written by AI, and the result with the skill. The post also shows an AI rewrite without the skill. Without the skill, the AI makes up facts so the text sounds good. The skill keeps only what you wrote, and marks what you need to fill in with [פרט: ...].
+
+<details>
+<summary><b>Social post</b></summary>
+
+**Original (AI):**
+
+> 🚀 \*\*המעבר לענן: לא רק טכנולוגיה, אלא גם שינוי תפיסה\*\* 🚀
+>
+> המעבר של המשרד שלכם ל-Microsoft 365 מהווה ציון דרך משמעותי בדרך לעבודה חכמה יותר — ולא בכדי.
+>
+> ✅ \*\*גמישות:\*\* עובדים מכל מקום, בכל זמן ומכל מכשיר.<br>
+> ✅ \*\*אבטחה:\*\* הגנה מתקדמת, חכמה ומקיפה על המידע שלכם.<br>
+> ✅ \*\*שיתוף פעולה:\*\* צוותים שעובדים יחד בצורה חלקה, יעילה ופשוטה.
+>
+> ב-SouliTEK אנחנו מלווים עסקים בתהליך הזה, ומבינים שמדובר לא רק במעבר טכני — אלא במסע שמשקף את הצמיחה של העסק שלכם ומדגיש את החשיבות של חדשנות.
+>
+> רוצים לשמוע עוד? 🚀
+
+**Without the skill:** the AI added facts that were not in the original, such as "מהבית, מהלקוח או מהטלפון" and "לא נעלמים אחרי ההעברה", and kept "לא רק".
+
+> המעבר ל-Microsoft 365 הוא לא רק החלפת תוכנה. הוא משנה את הדרך שבה המשרד עובד.
+>
+> אחרי המעבר, העובדים יכולים לפתוח את הקבצים שלהם מהבית, מהלקוח או מהטלפון, בלי לחפש מי שמר מה ובאיזו גרסה. המידע מוגן יותר, כי ההגדרות והעדכונים מנוהלים במקום אחד. וכשכמה אנשים עובדים על אותו מסמך, כולם רואים את אותה גרסה.
+>
+> ב-SouliTEK אנחנו מלווים עסקים בדרך הזו מההתחלה ועד שהכול עובד. לא נעלמים אחרי ההעברה.
+>
+> רוצים לבדוק אם זה מתאים לכם? תכתבו לנו.
+
+**With the skill:** every sign is gone, no fact was added, and the empty spots are marked for you to fill in.
+
+> המעבר לענן
+>
+> המעבר של המשרד שלכם ל-Microsoft 365. [פרט: מה השתנה בפועל אצל לקוח אחרי המעבר?]
+>
+> עובדים מכל מקום ומכל מכשיר.<br>
+> הגנה על המידע שלכם. [פרט: איזו הגנה בדיוק?]<br>
+> צוותים שעובדים יחד.
+>
+> ב-SouliTEK אנחנו מלווים עסקים בתהליך הזה. [פרט: איך נראה הליווי?]
+>
+> רוצים לשמוע עוד? 🚀
+
+</details>
+
+<details>
+<summary><b>Client email</b></summary>
+
+**Original (AI):**
+
+> שלום מיכל,
+>
+> תודה רבה על הפנייה שלך! אני שמח לעדכן אותך לגבי מצב הגיבויים במשרד.
+>
+> חשוב לציין כי מערכת הגיבוי הנוכחית שלך ממלאת תפקיד מכריע בהגנה על המידע העסקי. על פי הערכות בענף, רוב העסקים הקטנים שחווים אובדן מידע מתקשים להתאושש.
+>
+> \*\*מה בדקנו:\*\*
+> - \*\*גיבוי ענן:\*\* פועל כסדרו ומגבה כל לילה.
+> - \*\*גיבוי מקומי:\*\* הדיסק החיצוני מלא ב-92% ודורש החלפה.
+> - \*\*בדיקת שחזור:\*\* לא בוצעה בחודשים האחרונים.
+>
+> לסיכום, המצב הכללי טוב, אך כדאי שתשקלי להחליף את הדיסק החיצוני בהקדם ולקבוע בדיקת שחזור — צעד קטן שמבטיח שקט נפשי גדול.
+>
+> מקווה שזה עוזר! אם תרצי, אוכל להכין לך גם הצעת מחיר לדיסק חדש.
+>
+> בברכה,<br>
+> איתן
+
+**With the skill:** "חשוב לציין", "תפקיד מכריע", "לסיכום", the bold-header list and the em dash are gone. The female voice (שלך, תשקלי, תרצי) and the closing lines to Michal stay. The claim with no source is marked.
+
+> שלום מיכל,
+>
+> תודה רבה על הפנייה שלך! אני שמח לעדכן אותך לגבי מצב הגיבויים במשרד.
+>
+> מערכת הגיבוי הנוכחית שלך מגנה על המידע העסקי. רוב העסקים הקטנים שחווים אובדן מידע מתקשים להתאושש. [פרט: מי אמר? מקור?]
+>
+> בדקנו שלושה דברים. גיבוי הענן פועל כסדרו ומגבה כל לילה. בגיבוי המקומי, הדיסק החיצוני מלא ב-92% ודורש החלפה. בדיקת שחזור לא בוצעה בחודשים האחרונים.
+>
+> המצב הכללי טוב, אך כדאי שתשקלי להחליף את הדיסק החיצוני בהקדם ולקבוע בדיקת שחזור.
+>
+> מקווה שזה עוזר! אם תרצי, אוכל להכין לך גם הצעת מחיר לדיסק חדש.
+>
+> בברכה,<br>
+> איתן
+
+</details>
+
+<details>
+<summary><b>Security update post</b></summary>
+
+**Original (AI):**
+
+> 🔐 \*\*עדכון קריטי ל-Windows: אל תדחו אותו!\*\* 🔐
+>
+> אתמול Microsoft שחררה עדכון קריטי שסוגר את CVE-2026-21345 – פרצה שמאפשרת לתוקף להשתלט על המחשב מרחוק.
+>
+> אני ממליץ להתקין אותו עוד היום. מומחים רבים טוענים שרוב הפריצות לעסקים קטנים מתחילות בעדכון שלא הותקן.
+>
+> זה לא רק עניין של אבטחה – זה עניין של שקט נפשי, רציפות עסקית וביטחון.
+>
+> ✅ פותחים את Windows Update<br>
+> ✅ לוחצים על "בדוק אם יש עדכונים"<br>
+> ✅ מפעילים מחדש
+>
+> רוצים שאבדוק לכם את המחשבים? 💬
+
+**With the skill:** "עדכון קריטי" and the CVE number stay as written, because they are technical terms. The dashes became periods, the repeated ✅ came off, and the group of three got shorter.
+
+> 🔐 עדכון קריטי ל-Windows: אל תדחו אותו!
+>
+> אתמול Microsoft שחררה עדכון קריטי שסוגר את CVE-2026-21345. זו פרצה שמאפשרת לתוקף להשתלט על המחשב מרחוק.
+>
+> אני ממליץ להתקין אותו עוד היום. מומחים רבים טוענים שרוב הפריצות לעסקים קטנים מתחילות בעדכון שלא הותקן. [פרט: מי אמר? מקור?]
+>
+> זה עניין של שקט נפשי ורציפות עסקית. [פרט: מה עסק קטן מפסיד כשמחשב נפרץ?]
+>
+> פותחים את Windows Update<br>
+> לוחצים על "בדוק אם יש עדכונים"<br>
+> מפעילים מחדש
+>
+> רוצים שאבדוק לכם את המחשבים? 💬
+
+</details>
+
 ## 🚀 Install
 
 Works in the Claude app on the Code tab, or in Codex. Not in the regular chat.
