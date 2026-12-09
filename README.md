@@ -261,31 +261,9 @@
 
 ## 🗑️ הסרה
 
-הסקילים הם רק קבצים בתיקייה. הם לא מתקינים תוכנה ב Windows ולא משנים הגדרות, ולכן כדי להסיר אותם מספיק למחוק את הקבצים.
+**סקילים:** מוחקים את תיקיית הסקיל מתוך `.claude\skills` ו `.agents\skills`, או מבקשים מהסוכן: "תמחק את הסקילים של SouliTEK מהתיקייה הזו".
 
-**סקיל אחד:** מוחקים את התיקייה של הסקיל, למשל `duplicate-check`, מתוך `.claude\skills` ומתוך `.agents\skills` בתיקייה שבה התקנתם.
-
-**כל הסקילים:** אם התקנתם לתיקייה SouliTEK-Skills, מוחקים את כל התיקייה. אם התקנתם לפרויקט קיים, מוחקים מתוך `.claude\skills` ומתוך `.agents\skills` רק את התיקיות `laptop-check`, `security-check`, `duplicate-check` ו `humanizer`.
-
-אפשר גם לבקש מהסוכן בצ'אט:
-
-```
-תמחק את הסקילים של SouliTEK מהתיקייה הזו
-```
-
-**מה נשאר אחרי הבדיקות:** כל בדיקה שומרת קבצי עבודה בתיקייה שבה היא רצה (`.laptop-check`, `.security-check`, `.duplicate-check`), ודוח PDF בשולחן העבודה. הם לא נמחקים יחד עם הסקילים, ואפשר למחוק אותם ידנית.
-
-**המוד:** בסשן בטרמינל:
-
-```
-/plugin uninstall usage-bar@soulitek-skills
-```
-
-באפליקציה של Claude: לוחצים + ליד תיבת הכתיבה, Plugins, ומסירים את Usage Bar. כדי להסיר גם את ה marketplace:
-
-```
-/plugin marketplace remove soulitek-skills
-```
+**מוד:** `/plugin uninstall usage-bar@soulitek-skills`, או באפליקציה: + ליד תיבת הכתיבה, Plugins, ומסירים את Usage Bar.
 
 ## 🔒 פרטיות
 
