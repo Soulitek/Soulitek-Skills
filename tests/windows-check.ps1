@@ -11,7 +11,7 @@ $ErrorActionPreference = 'Stop'
 if ($PSVersionTable.PSVersion.Major -ne 5) { throw 'Run this test with powershell.exe (Windows PowerShell 5.1), not pwsh.' }
 
 $repo = Split-Path -Parent $PSScriptRoot
-$OutDir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutDir)
+$OutDir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutDir).TrimEnd('\')   # a backslash before the closing quote breaks the path
 New-Item -ItemType Directory -Path $OutDir -Force | Out-Null
 $work = Join-Path $env:TEMP "soulitek-windows-check-$PID"
 New-Item -ItemType Directory -Path $work -Force | Out-Null
@@ -34,11 +34,13 @@ function Invoke-Script([string]$Path, [string[]]$More = @()) {
     $null = $p.Handle   # without this, ExitCode is empty after WaitForExit
     $done = $p.WaitForExit(300000)
     if (-not $done) { $p.Kill(); $p.WaitForExit() }
+    $text = [IO.File]::ReadAllText($outFile)
     $json = $null
-    try { $json = [IO.File]::ReadAllText($outFile) | ConvertFrom-Json } catch { }
+    try { $json = $text | ConvertFrom-Json } catch { }
     [pscustomobject]@{
         Ok     = $done -and $p.ExitCode -eq 0
         Reason = if ($done) { "exit code $($p.ExitCode). $([IO.File]::ReadAllText($errFile))" } else { 'no answer after 5 minutes' }
+        Text   = $text
         Json   = $json
     }
 }
@@ -60,11 +62,14 @@ function Test-Script([string]$Path, [string]$File) {
     $collect = Invoke-Script $Path
     if (-not $collect.Ok) { Write-Failure $File 'Collect' $collect.Reason; return }
     if (-not $collect.Json.recommendationsFile) { Write-Failure $File 'Collect' 'the output is not JSON with a recommendationsFile value'; return }
+    if ($collect.Text -match '\?{3,}') { Write-Failure $File 'Collect' 'the Hebrew in the output was lost and became question marks'; return }
 
     [IO.File]::WriteAllText($collect.Json.recommendationsFile, 'זו שורת בדיקה בעברית.', (New-Object Text.UTF8Encoding $true))
     $report = Invoke-Script $Path @('-Report', '-NoOpen', '-OutDir', "`"$OutDir`"")
     if (-not $report.Ok) { Write-Failure $File 'Report' $report.Reason; return }
     if ("$($report.Json.report)" -notlike '*.pdf' -or -not (Test-Path -LiteralPath $report.Json.report)) { Write-Failure $File 'Report' "no PDF file was made. The script gave: $($report.Json.report)"; return }
+    $size = (Get-Item -LiteralPath $report.Json.report).Length
+    if ($size -lt 20KB) { Write-Failure $File 'Report' "the PDF has only $size bytes, so it is probably empty"; return }
     if ($report.Json.recommendations -ne 1) { Write-Failure $File 'Report' "expected 1 recommendation in the report, got $($report.Json.recommendations)"; return }
 
     Write-Host "OK $File"

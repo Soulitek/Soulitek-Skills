@@ -17,7 +17,7 @@ Public repo: skills for Claude Code and Codex, and mods for Claude Code. Users a
 ## Checks
 
 - Real test, on Windows: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests\windows-check.ps1 -OutDir <temporary folder>`. GitHub Actions runs it on every pull request that changes a skill.
-- On Linux you can only check syntax with `pwsh`. Do not say a script works until the Windows check is green.
+- On Linux you can only check syntax with `pwsh`, and it accepts PowerShell 7 syntax that 5.1 rejects. Do not say a script works until the Windows check is green.
 - Never commit or upload a report or a data folder from a real computer.
 
 ## Cloud sessions

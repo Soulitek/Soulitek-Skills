@@ -1,0 +1,5 @@
+# Data and reports from a real computer. This repo is public.
+.laptop-check/
+.security-check/
+.duplicate-check/
+*.pdf
