@@ -1,0 +1,22 @@
+name: Windows check
+on:
+  pull_request:
+    paths: ["skills/**", "tests/**", ".github/workflows/windows-check.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - shell: powershell
+        run: ./tests/windows-check.ps1 -OutDir "$env:RUNNER_TEMP/reports"
+      # The reports describe GitHub's own machine, so they hold nothing private.
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: reports
+          path: ${{ runner.temp }}/reports
+          retention-days: 7
