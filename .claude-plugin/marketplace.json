@@ -1,5 +1,6 @@
 {
   "name": "soulitek-skills",
+  "description": "Mods for Claude Code by SouliTEK",
   "owner": { "name": "SouliTEK" },
   "plugins": [
     {
